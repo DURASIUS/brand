@@ -1,0 +1,20 @@
+{
+  "name": "Durasius",
+  "version": "1.0.0",
+  "motto": "Vision. Motion. Legacy.",
+  "page": "https://durasius.com/brand",
+  "colors": {
+    "black": "#060709",
+    "coal": "#14171b",
+    "iron": "#262a30",
+    "slate": "#4a515a",
+    "steel": "#6f7781",
+    "silver": "#a0a7b1",
+    "mist": "#c3c8cf",
+    "white": "#f5f6f7",
+    "gold": "#dfbf7f"
+  },
+  "font": { "family": "Archivo", "fallback": "system-ui, sans-serif", "heading": 800, "strong": 700, "text": 400 },
+  "logo": { "clearSpace": 0.25, "minimum": { "iconPx": 16, "logoPx": 24, "iconMm": 5, "logoMm": 8 } },
+  "motion": { "ease": "cubic-bezier(.16, 1, .3, 1)", "quick": "0.2s", "calm": "0.8s" }
+}

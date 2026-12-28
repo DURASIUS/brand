@@ -1,0 +1,10 @@
+{
+  "name": "durasius-brand",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node package/sync.mjs --check"
+  },
+  "devDependencies": { "fflate": "^0.8.2", "sharp": "^0.34.0" }
+}

@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "files": {
+    "brand.json": "d3fde126ec2e737da60904a6c50e7b62828325e0eeaa9b09fddf7f3a65975d12",
+    "durasius-brand.zip": "a08e667ceb77911febec50c9fe85d325ab85420fa3cf83f41c01da9fe67dba05",
+    "fonts/OFL.txt": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b",
+    "fonts/archivo-latin-ext-wght-normal.woff2": "08dfef0c57983671dfc07572ef7cd1551fc846d2b6f081faad7f0f1e25a2a109",
+    "fonts/archivo-latin-wght-normal.woff2": "10508b296e0d5416ea978a010df21bba3ace1489d95ce7e4bb0f1d1cd550d8d1",
+    "logo/avatar.svg": "882a6fa10ec1337ba63e3f9b927989f678f49dd5aa5dd8f3a67eee17250aa10c",
+    "logo/favicon.svg": "32485cfa9cfb2cf8d71741ee599bd56afa35bec7d6c51d0d66f3c990100f516d",
+    "logo/icon-black.svg": "b3678eeed403f3fc96349d0a7a6abf62cc3b4d9a3726bd0f511f9174c3cd7364",
+    "logo/icon-gold.svg": "387a7b1876cf22b00925ec36d496e0d688f58b28018447a2bd8afeb59f2b218b",
+    "logo/icon-silver.svg": "d82e11436dbb9a17b3c3155269569bea3ca31721e03e6b67a49c69b56d54887d",
+    "logo/icon-white.svg": "87dd20c1887fc501b6173503debb343d6939b06c23d91732b4dc3fc3608b4819",
+    "logo/logo-black.svg": "83982a42c642efc4d7e650d0668b5940b48c7828846dbcefa3fbaadb9188914d",
+    "logo/logo-stacked-black.svg": "322272c0b6be17e85c09df6f2fe5b2f0091922642b6a9d7a463f2b63ca528069",
+    "logo/logo-stacked-white.svg": "d33507f16b27107fab1bc422b0f873a6744f984d83ec6af707cfe95d3982ab5f",
+    "logo/logo-white.svg": "7e04960066ef1676208270708e60e8f8d954328973dce6a1bf7fe074a7c0d3ac",
+    "logo/wordmark-black.svg": "a8e1d51dce84faf897d301976ebc0d73561ecabed516a7ee2cea6689c9f09cbd",
+    "logo/wordmark-white.svg": "263da924b3452a48f85f7fbeadc5fa745a6d3a78831b7dc2a9e0dde71a5f1c12",
+    "png/apple-touch-icon.png": "9c01ad35f2546e5c74bcf46eeb0b1f133b5c55c3bee8c2a17c4ee7ac4d95034f",
+    "png/avatar.png": "b9c82c42d0763dd52f8cbd33d9508478483810b5466f54fde3c18a21eba053f6",
+    "png/icon-black.png": "873d132595f7165f9a31f69ad9ef1f6af18cfee486eae7c612caad4fc7d99c6b",
+    "png/icon-gold.png": "da2c3f73e99f97e4e11e2314f41f1399b07b03ebd7a79e691d8e14aadd682fbf",
+    "png/icon-silver.png": "d754c5e7410a2b48e41be21839b73f63d7f5b217208a033e82662fe2d4f8dfbf",
+    "png/icon-white.png": "4cf5ef857cbced45754418965ea6ad3633022840c2365a5b5feb9a8533697d45",
+    "png/logo-black.png": "27e941b8c09ae2a2d8e6d4b6ad7891eeb27018abbe062b09646e32d56cc79b49",
+    "png/logo-white.png": "658393a10d1adef3de0a35772d41b5a62975b2ae8ffd4d3bb5c043d439181d78",
+    "sync.mjs": "c44b6c36be1b7e880ae49249319e105d8cb514c33a879b801acba8e4789e95d7",
+    "tokens.css": "621dd3de797903b498718eee88ef02ce3ee962203230e228610baac5ae21301f"
+  }
+}
