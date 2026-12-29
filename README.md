@@ -42,7 +42,18 @@ Black leads, white speaks, silver supports. **Gold is a spark, not a colour sche
 
 ## Type
 
-Archivo, in `package/fonts` (free under the SIL Open Font License). Headings 800 with tight spacing (-0.035em), strong text 700, text 400. Sentence case. If Archivo is not available, use the system sans-serif.
+Archivo, in `package/fonts` (free under the SIL Open Font License). Headings 800, strong text 700, text 400. Sentence case. If Archivo is not available, use the system sans-serif.
+
+Letter spacing:
+
+| Where | Spacing | Note |
+|---|---|---|
+| DURASIUS in the logo | +0.05em (5%) | Archivo 700, capitals. Already in the logo files, never add it again |
+| Large headings | -0.035em (-3.5%) | Archivo 800 |
+| Small headings | -0.015em to -0.02em | About 18 to 28 px |
+| Text | 0 | |
+
+Use the logo files wherever you can. Set the name in type only where a file cannot be used, with the values above.
 
 ## Shape and motion
 
